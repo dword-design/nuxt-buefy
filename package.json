@@ -52,7 +52,7 @@
     "nuxt-svgo-loader": "^0.6.3",
     "output-files": "^3.0.0",
     "port-ready": "npm:@dword-design/port-ready-fork@^0.0.3",
-    "sass-embedded": "^1.97.1",
+    "sass-embedded": "^2.0.0",
     "tree-kill-promise": "^5.0.0"
   },
   "peerDependencies": {
